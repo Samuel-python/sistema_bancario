@@ -1,2 +1,2 @@
-# sistema_bancario
-Si,ulação de sistema bancário em Python, utilizando promgamação orientada a objetos. validação de CPF, cadastro de usuario, autenticação, depósito, saque e modularização
+# sistema_bancário
+Simulação de sistema bancário em Python, utilizando programação orientada a objetos. validação de CPF, cadastro de usuário, autenticação, depósito, saque e modularização
