@@ -26,7 +26,3 @@ Projeto desenvolvido para fins educacionais, com armazenamento de dados em memó
 
 ## Autor
 Samuel Pereira Lopes - Estudante de Ciência De Dados
-
-## Autor
-
-Samuel Pereira Lopes — Estudante de Ciência de Dados.
